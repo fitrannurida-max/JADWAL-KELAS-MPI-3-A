@@ -1,0 +1,6 @@
+{
+  "name": "JADWAL KELAS",
+  "description": "Sistem informasi jadwal pelajaran satu kelas untuk melihat jadwal harian, jadwal mingguan, dan pengumuman perubahan jadwal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
